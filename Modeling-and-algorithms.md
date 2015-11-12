@@ -80,6 +80,7 @@ Calculate the _efficient number of particles_, when it is smaller than ![](http:
 [ https://youtu.be/_234wNp0ssU]( https://youtu.be/_234wNp0ssU)
 
 **Sum of gaussian optimization**
+
 ![](http://mathurl.com/pqwbh8z.png)
 
 
