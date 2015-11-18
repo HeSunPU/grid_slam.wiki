@@ -54,15 +54,24 @@ Each particle represents an assumption for the robot path. The more the number o
 ## Algorithm
 Assume we have N particles in total, at time k-1, the joint state is ![](http://mathurl.com/p9ew5wk.png):
 
-**1. Draw a sample ![](http://mathurl.com/otzzrg5.png) for new time step based on proposal distribution ![](http://mathurl.com/ohenx4n.png), and add it to the particle history;**
+**1. Draw a sample ![](http://mathurl.com/otzzrg5.png) for new time step and add it to the particle history;**
 
-**2. Scan matching for the point cloud;**
+(1) Gaussian motion model![](http://mathurl.com/onet64l.png) ;
 
-**3. Renew sampled weight ![](http://mathurl.com/psjfpoy.png);**
+(2) Scan matching for the point cloud (ICP);
 
-**4. Perform resampling;**
+(3) Kalman filter or parameter-adaptive filter to correct the systematic error(left-directional bias here);
 
-**5. For each particle, update the grid using the algorithm above.**
+(4) Dynamic programming to find most possible pose - Viterbi algorithm;
+
+(5) Dirichlet process or Gaussian mixture model(GMM) to estimate ![](http://mathurl.com/novwqf2.png)
+
+**2. Renew sampled weight ![](http://mathurl.com/px6efdg.png);**
+
+**3. Perform resampling;**
+
+**4. For each particle, update the grid using the algorithm above.**
+
 
 ## Resampling
 During resampling procedure, the particles with a low important weight ![](http://mathurl.com/ov5ugal.png) are replaced by particles with a high weight. To do automatically resampling, we consider an _efficient number of particles_ which was first introduced by Liu (["Metropolized independent sampling with comparisons to rejection sampling and importance sampling."](http://link.springer.com/article/10.1007/BF00162521)):
