@@ -25,4 +25,4 @@ The mobile robot will scan the front half plane in each observation. The map gen
 # Visualization
 100X speed, display the robot location and laser point cloud (sampling each 10 steps):
 
-[https://youtu.be/nHmkirSFQZo](https://youtu.be/nHmkirSFQZo)
+[https://www.youtube.com/watch?v=XDe5OkRfGEA](https://www.youtube.com/watch?v=XDe5OkRfGEA)
